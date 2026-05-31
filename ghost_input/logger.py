@@ -37,9 +37,9 @@ def setup_logging(level: int = logging.INFO) -> logging.Logger:
         level: Minimum severity level to display (default ``INFO``).
 
     Returns:
-        A ``logging.Logger`` instance named ``keyboard_visualizer``.
+        A ``logging.Logger`` instance named ``ghost_input``.
     """
-    logger = logging.getLogger("keyboard_visualizer")
+    logger = logging.getLogger("ghost_input")
     logger.setLevel(level)
 
     # Avoid adding duplicate handlers if called more than once.

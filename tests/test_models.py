@@ -1,5 +1,5 @@
 import time
-from keyboard_visualizer.models import KeyEvent, EventType, KeyCategory
+from ghost_input.models import KeyEvent, EventType, KeyCategory
 
 def test_key_event_creation():
     """Verify that a KeyEvent is initialized with the correct values and categories."""

@@ -1,5 +1,5 @@
 import logging
-from keyboard_visualizer.config import AppConfig
+from ghost_input.config import AppConfig
 
 def test_app_config_defaults():
     """Verify that default config parameters are correct."""

@@ -1,14 +1,14 @@
 from pynput.keyboard import Key, KeyCode
-from keyboard_visualizer.event_handler import (
+from ghost_input.event_handler import (
     classify_key,
     _extract_key_name,
     _extract_vk_code,
     _extract_scan_code,
     KeyboardEventHandler
 )
-from keyboard_visualizer.models import KeyCategory, EventType
-from keyboard_visualizer.statistics import SessionStatistics
-from keyboard_visualizer.ui_output import ConsoleRenderer
+from ghost_input.models import KeyCategory, EventType
+from ghost_input.statistics import SessionStatistics
+from ghost_input.ui_output import ConsoleRenderer
 
 def test_classify_key():
     """Verify that key strings are classified correctly into categories."""

@@ -55,7 +55,7 @@ from .models import EventType, KeyCategory, KeyEvent
 from .statistics import SessionStatistics
 from .ui_output import ConsoleRenderer
 
-logger = logging.getLogger("keyboard_visualizer")
+logger = logging.getLogger("ghost_input")
 
 
 # ======================================================================

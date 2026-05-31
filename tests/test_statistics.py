@@ -1,6 +1,6 @@
 import time
-from keyboard_visualizer.models import KeyEvent, EventType, KeyCategory
-from keyboard_visualizer.statistics import SessionStatistics
+from ghost_input.models import KeyEvent, EventType, KeyCategory
+from ghost_input.statistics import SessionStatistics
 
 def test_statistics_recording():
     """Verify that statistics record presses and releases correctly."""

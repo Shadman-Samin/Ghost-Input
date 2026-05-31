@@ -1,4 +1,4 @@
-# ⌨️ Keyboard Event Visualizer
+# ⌨️ GhostInput
 
 [![Python Version](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](https://opensource.org/licenses/MIT)
@@ -84,9 +84,9 @@ Because low-level keyboard listeners are structurally identical to malicious key
 
 ```
 keylogger/
-├── keyboard_visualizer/
+├── ghost_input/
 │   ├── __init__.py          # Package initialization, versioning, metadata
-│   ├── __main__.py          # Package execution wrapper (python -m keyboard_visualizer)
+│   ├── __main__.py          # Package execution wrapper (python -m ghost_input)
 │   ├── main.py              # Lifecycle coordinator, global exits, and file writer
 │   ├── models.py            # Strongly typed KeyEvent structures & category enums
 │   ├── config.py            # Immutable config dataclass (save_to_file, colors, exits)
@@ -110,7 +110,7 @@ keylogger/
 
 ## ⚙️ Configuration & Environment Settings
 
-The behavior of the visualizer can be tweaked within `keyboard_visualizer/config.py` by adjusting fields in the `AppConfig` class:
+The behavior of the visualizer can be tweaked within `ghost_input/config.py` by adjusting fields in the `AppConfig` class:
 
 ```python
 @dataclass(frozen=True)
@@ -160,7 +160,7 @@ class AppConfig:
 ### Running the Visualizer
 Start the package directly from your terminal:
 ```bash
-python -m keyboard_visualizer
+python -m ghost_input
 ```
 
 ---

@@ -53,7 +53,7 @@ from .ui_output import ConsoleRenderer
 
 
 def main() -> None:
-    """Run the Keyboard Event Visualizer."""
+    """Run GhostInput."""
 
     # 1. Configuration ------------------------------------------------
     config = AppConfig.default()
@@ -100,7 +100,7 @@ def main() -> None:
 
     # 3. Startup banner -----------------------------------------------
     renderer.render_banner()
-    log.info("Keyboard Event Visualizer started.  Press ESC to exit.")
+    log.info("GhostInput started.  Press ESC to exit.")
 
     # 4. Start listener (blocks until ESC is pressed) -----------------
     try:
@@ -117,4 +117,4 @@ def main() -> None:
         # 5. Session summary ------------------------------------------
         print_summary()
 
-    log.info("Keyboard Event Visualizer exited cleanly.")
+    log.info("GhostInput exited cleanly.")

@@ -1,7 +1,7 @@
 import os
 import unittest.mock as mock
-from keyboard_visualizer.main import main
-from keyboard_visualizer.config import AppConfig
+from ghost_input.main import main
+from ghost_input.config import AppConfig
 
 def test_main_summary_file_saving(mocker):
     """Test that main's print_summary saves the session log if enabled."""
@@ -10,13 +10,13 @@ def test_main_summary_file_saving(mocker):
     # In main(), atexit.register registers print_summary.
     # Instead of running the full listener.join which blocks, we can mock Listener.
     
-    mock_listener = mocker.patch("keyboard_visualizer.main.Listener")
+    mock_listener = mocker.patch("ghost_input.main.Listener")
     # Make Listener context manager exit immediately without blocking
     mock_listener.return_value.__enter__.return_value = mocker.Mock()
     
     # Mock config defaults so that save_to_file is True
     mock_config = AppConfig(save_to_file=True)
-    mocker.patch("keyboard_visualizer.config.AppConfig.default", return_value=mock_config)
+    mocker.patch("ghost_input.config.AppConfig.default", return_value=mock_config)
     
     # Mock open and os.path.join
     mock_open = mocker.patch("builtins.open", mocker.mock_open())
@@ -38,11 +38,11 @@ def test_main_summary_file_saving(mocker):
 
 def test_main_summary_file_saving_disabled(mocker):
     """Test that main's print_summary does not save the session log if disabled."""
-    mock_listener = mocker.patch("keyboard_visualizer.main.Listener")
+    mock_listener = mocker.patch("ghost_input.main.Listener")
     mock_listener.return_value.__enter__.return_value = mocker.Mock()
     
     mock_config = AppConfig(save_to_file=False)
-    mocker.patch("keyboard_visualizer.config.AppConfig.default", return_value=mock_config)
+    mocker.patch("ghost_input.config.AppConfig.default", return_value=mock_config)
     
     mock_open = mocker.patch("builtins.open", mocker.mock_open())
     

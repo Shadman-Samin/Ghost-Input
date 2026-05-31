@@ -1,6 +1,6 @@
 """
-Keyboard Event Visualizer
-=========================
+GhostInput
+==========
 
 An educational application that demonstrates how operating systems
 deliver keyboard events to applications. Visualizes key press and
@@ -12,4 +12,4 @@ educational purposes.
 """
 
 __version__ = "1.0.0"
-__author__ = "Keyboard Event Visualizer Contributors"
+__author__ = "GhostInput Contributors"

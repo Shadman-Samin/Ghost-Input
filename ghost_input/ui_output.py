@@ -77,7 +77,7 @@ class ConsoleRenderer:
         c = self._c
         print()
         print(f"{c.cyan}{c.bold}{'═' * 62}{c.reset}")
-        print(f"{c.cyan}{c.bold}  ⌨  KEYBOARD EVENT VISUALIZER{c.reset}")
+        print(f"{c.cyan}{c.bold}  ⌨  GHOSTINPUT{c.reset}")
         print(f"{c.cyan}{c.bold}{'═' * 62}{c.reset}")
         print()
         print(f"  {c.white}An educational tool for understanding keyboard events.{c.reset}")

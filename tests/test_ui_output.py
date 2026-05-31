@@ -1,7 +1,7 @@
 import time
-from keyboard_visualizer.config import AppConfig
-from keyboard_visualizer.models import KeyEvent, EventType, KeyCategory
-from keyboard_visualizer.ui_output import ConsoleRenderer
+from ghost_input.config import AppConfig
+from ghost_input.models import KeyEvent, EventType, KeyCategory
+from ghost_input.ui_output import ConsoleRenderer
 
 def test_console_renderer_banner(capsys):
     """Verify that render_banner outputs a structured table layout."""
@@ -11,7 +11,7 @@ def test_console_renderer_banner(capsys):
     renderer.render_banner()
     captured = capsys.readouterr()
     
-    assert "KEYBOARD EVENT VISUALIZER" in captured.out
+    assert "GHOSTINPUT" in captured.out
     assert "TIMESTAMP" in captured.out
     assert "EVENT" in captured.out
     assert "KEY" in captured.out
