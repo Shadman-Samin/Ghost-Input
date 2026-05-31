@@ -1,0 +1,8 @@
+# Keyboard Event Visualizer — Dependencies
+# Core
+pynput>=1.7.6
+colorama>=0.4.6
+
+# Development / Testing
+pytest>=7.0
+pytest-mock>=3.10
